@@ -2,7 +2,7 @@
 
 Date: 2026-05-31
 
-Scope: `slides/slide.tex`, `slides_script.tex`, `slides/generated_results.tex`, SGSMA PDF `C:/Users/walla/Downloads/2026149998 (1).pdf`, and benchmark artifacts under `artifacts/`.
+Scope: `slides/slide.tex`, `slides_script.tex`, `slides/generated_results.tex`, [SGSMA article](https://doi.org/10.1109/SGSMA65955.2026.11618772), and benchmark artifacts under `artifacts/`.
 
 ## Verdict
 

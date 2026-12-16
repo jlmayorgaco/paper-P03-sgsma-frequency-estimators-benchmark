@@ -47,3 +47,6 @@ slides_final/*.vrb
 
 # JOSS submission artifacts
 paper/paper.pdf
+
+# Use the IEEE DOI for the conference article. Keep author copies local.
+2026149998*.pdf
