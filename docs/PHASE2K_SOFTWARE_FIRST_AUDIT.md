@@ -26,7 +26,7 @@ and publication packaging, not the core benchmark implementation:
 - local history starts on 2026-04-01, which is less than six months before this
   audit date if the local mirror reflects the public repository history.
 
-Best route: keep `2026149998.pdf` as the presented SGSMA record, then prepare an
+Cite the [published conference article](https://doi.org/10.1109/SGSMA65955.2026.11618772) and prepare an
 OpenFreqBench software paper. Phase 2-G should be framed as a reproducible
 reference use case, not as the main claim of a results-first journal paper.
 

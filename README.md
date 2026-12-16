@@ -11,6 +11,9 @@ OpenFreqBench is a benchmark CLI for grid-frequency estimators. It runs
 single-phase scenarios, compares estimators, writes reproducible artifacts, and
 keeps the canonical metric formulas locked.
 
+For the published SGSMA 2026 benchmark, see the [article on IEEE Xplore](https://doi.org/10.1109/SGSMA65955.2026.11618772).
+The software license covers the code and does not grant rights to redistribute the article.
+
 You can change the estimator, scenario, run config, and hypotheses. You cannot
 rewrite the benchmark metrics from YAML. That is the point.
 

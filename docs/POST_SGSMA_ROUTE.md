@@ -2,9 +2,8 @@
 
 Date: 2026-06-08
 
-This repo now treats the SGSMA submission as a frozen presented-paper artifact. The file
-`2026149998.pdf` is the record of what was presented. New work should not silently revise
-those claims. Any follow-up must start from a clean OpenFreqBench/ATLAS evidence contract.
+The [SGSMA 2026 article](https://doi.org/10.1109/SGSMA65955.2026.11618772) is the record of the conference study.
+Preserve its claims and cite the published work directly. Any follow-up must start from a clean OpenFreqBench/ATLAS evidence contract.
 
 ## Position
 

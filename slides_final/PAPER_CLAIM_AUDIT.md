@@ -1,6 +1,6 @@
 # Paper Claim Audit for `slide_final.tex`
 
-Primary paper source: `C:/Users/walla/Downloads/2026149998 (1).pdf`
+Primary paper source: [SGSMA article](https://doi.org/10.1109/SGSMA65955.2026.11618772)
 
 The final compact deck uses the paper-extracted assets already present in
 `../slides/figures`. These were visually checked before integration.

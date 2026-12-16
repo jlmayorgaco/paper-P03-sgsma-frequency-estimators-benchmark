@@ -10,7 +10,7 @@ artifacts, generated slide audits, or partial Monte Carlo outputs.
 
 Phase 0 includes:
 
-- keeping `2026149998.pdf` as the frozen SGSMA presented-paper artifact;
+- preserving the [published SGSMA record](https://doi.org/10.1109/SGSMA65955.2026.11618772) by reference,
 - removing generated artifacts and tracked temporary outputs;
 - keeping generated outputs out of Git;
 - making pytest collection deterministic;
